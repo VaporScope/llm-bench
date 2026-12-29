@@ -1,0 +1,14 @@
+{
+  "FP16": {
+    "vram_gib": 13.6513671875,
+    "file_gb": 14.497337312,
+    "prompt_tps": 3325.861388,
+    "generation_tps": 28.526405
+  },
+  "4-bit (Q4_K_M)": {
+    "vram_gib": 4.2978515625,
+    "file_gb": 4.372811936,
+    "prompt_tps": 3049.25014,
+    "generation_tps": 88.612826
+  }
+}
